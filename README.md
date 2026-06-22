@@ -129,7 +129,7 @@ The system verifies parking slot availability before allowing vehicle entry and 
 
 This project was developed as a **Group Minor Project** by:
 
-- **Rakhi** (2315188)
+- **Rakhi Bhatt** (2315188)
 - **Ramandeep Kaur** (2315189)
 - **Shubam Sarmal** (2315254)
 
