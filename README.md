@@ -8,6 +8,14 @@ SmartPark AI is an intelligent parking assistance system designed to improve par
 
 The system verifies parking slot availability before allowing vehicle entry and ensures that parking charges are processed only when a parking space is available. This improves transparency, reduces congestion, and enhances the overall parking experience.
 
+## 🔗 Further Development – Major Project
+
+This project has been further extended and enhanced as a **Major Project** with additional features, improved functionality, and advanced parking management capabilities.
+
+The complete source code and further development details are available in the following repository:
+
+👉 **[Explore SmartPark AI – Major Project Repository](https://github.com/rakhiBhatt2023/Major-Project)**
+
 ---
 
 ## 🎯 Objectives
